@@ -113,7 +113,7 @@ const productsReviews: ProductReviews[] = [
 
 // Filter
 
-const fetchProductCatalog = (): Promise<ProductCatalog[]> => {
+export const fetchProductCatalog = (): Promise<ProductCatalog[]> => {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
       if (Math.random() < 0.8) {
@@ -125,7 +125,7 @@ const fetchProductCatalog = (): Promise<ProductCatalog[]> => {
   });
 };
 
-const fetchProductReviews = (productId: number): Promise<ProductReviews[]> => {
+export  const fetchProductReviews = (productId: number): Promise<ProductReviews[]> => {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
       const productReviews = productsReviews.filter(
@@ -142,7 +142,7 @@ const fetchProductReviews = (productId: number): Promise<ProductReviews[]> => {
   });
 };
 
-const fetchSalesReport = (): Promise<SalesReport> => {
+export const fetchSalesReport = (): Promise<SalesReport> => {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
       if (Math.random() > 0.3) {
